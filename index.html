@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkarsh AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🤖 Utkarsh AI Assistant</h1>
+
+    <div class="mode-selector">
+        <button id="chatBtn" class="active">💬 Chat Mode</button>
+        <button id="codeBtn">💻 Code Mode</button>
+    </div>
+
+    <div id="chatBox"></div>
+
+    <div class="input-area">
+
+        <label for="fileInput" class="uploadBtn">
+            📎
+        </label>
+
+        <input
+            type="file"
+            id="fileInput"
+            hidden
+        >
+
+        <input
+            type="text"
+            id="message"
+            placeholder="Type your message..."
+        >
+
+        <button id="sendBtn">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
